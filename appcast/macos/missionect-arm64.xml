@@ -3,6 +3,13 @@
   <channel>
     <title>Missionect macOS updates</title>
     <item>
+      <title>Missionect 1.0.3+60</title>
+      <sparkle:version>60</sparkle:version>
+      <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/hyw950/missionect-releases/releases/download/v1.0.3%2B60/Missionect-1.0.3%2B60-macos-arm64.dmg" length="44830175" type="application/octet-stream" sparkle:edSignature="ydhwiMQ8OdWBrEUBibKD90z6ErFT662SM7uzLUURPxa/AHL4CPdZwap2tDtxQDC9zg+0S4WaffJ5bTq8iLUFCg==" />
+    </item>
+    <item>
       <title>Missionect 1.0.0+55</title>
       <sparkle:version>55</sparkle:version>
       <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
