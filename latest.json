@@ -1,6 +1,6 @@
 {
   "version": "1.0.3+60",
-  "publishedAt": "2026-12-17T12:05:21Z",
+  "publishedAt": "2026-12-18T00:03:30Z",
   "artifacts": [
     {
       "platform": "macos",
@@ -43,12 +43,12 @@
       "description": "미션을 계획하고 일상을 기록하는 메인 앱입니다.",
       "platform": "windows",
       "architecture": "x64",
-      "version": "1.0.0+63",
-      "fileSizeBytes": 29556216,
-      "publishedAt": "2026-12-17T12:05:21Z",
+      "version": "1.0.0+64",
+      "fileSizeBytes": 29561208,
+      "publishedAt": "2026-12-18T00:03:30Z",
       "minimumOsVersion": "Windows 10 1809 (64-bit)",
-      "sha256": "3a1534418d590fe86cba1129942d292fa027b0de21afc44756b05b0887b42a65",
-      "url": "https://github.com/hyw950/missionect-releases/releases/download/windows-v1.0.0%2B63/MissionectSetup-1.0.0-63-windows-x64.exe"
+      "sha256": "005dccf5ad75f581878988d98e30834b21acaca2d8d27594e49d9c52c91bd39c",
+      "url": "https://github.com/hyw950/missionect-releases/releases/download/windows-v1.0.0%2B64/MissionectSetup-1.0.0-64-windows-x64.exe"
     }
   ]
 }
